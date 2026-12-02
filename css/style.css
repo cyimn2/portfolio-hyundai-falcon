@@ -50,6 +50,7 @@ figure { margin: 0; }
 .hero-bg img { width: 1920px; height: 1080px; }
 
 .logo  { left: 60px; top: 72px; width: 130px; height: 26px; }
+.logo img { width: 130px; height: 26.2185px; }
 .intro { left: 60px; top: 245px; width: 304px; display: flex; flex-direction: column; gap: 28px; }
 .intro-title { font-size: 36px; font-weight: 700; line-height: 1.3; letter-spacing: -1.44px; }
 .intro-desc  { display: flex; flex-direction: column; gap: 24px; font-size: 18px; font-weight: 500; line-height: 1.6; }
