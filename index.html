@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>현대카드 Falcon 내부 시스템 고도화 프로젝트 — Portfolio</title>
+<meta name="description" content="복잡한 비용 정보를 시각화하고 일관된 사용성으로 보여주는 현대카드 Falcon 대시보드형 내부 시스템 디자인">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/style.css?v=1">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- Design base: 1920 × 3017 (Figma: port_최영일 / node 4:18718) -->
+<div class="viewport" id="viewport">
+  <main class="page" id="page">
+
+    <!-- HERO -->
+    <div class="hero-bg" aria-hidden="true"><img src="assets/hero.jpg" srcset="assets/hero.jpg 1x, assets/hero@2x.jpg 2x" alt="" width="1920" height="1080"></div>
+
+    <h1 class="logo reveal"><img src="assets/logo.png" srcset="assets/logo.png 1x, assets/logo@2x.png 2x" alt="Hyundai Card" width="130" height="26"></h1>
+    <div class="intro">
+      <h2 class="intro-title reveal" style="--d:.1s"><span class="ln">현대카드 FALCON</span><span class="ln">내부 시스템</span><span class="ln">고도화 프로젝트</span></h2>
+      <div class="intro-desc">
+        <p class="reveal" style="--d:.2s"><span class="ln">복잡한 정보를 시각화하고 컬러별 분류룰을</span><span class="ln">통해 실시간으로 보여지는 수치를 보다</span><span class="ln">명확하게 확인 할 수 있는 UI 구조정립</span></p>
+        <p class="reveal" style="--d:.3s"><span class="ln">일관된 사용성과 다양한 정보를 시각적인</span><span class="ln">체계를 통해 보다 쉽고 명확하게 보여줄</span><span class="ln">수 있는 대시보드형 시스템 디자인</span></p>
+      </div>
+      <p class="role reveal" style="--d:.4s"><span class="ln">Design Directing</span><span class="ln">Design</span></p>
+    </div>
+
+    <!-- OVERVIEW -->
+    <p class="summary reveal"><span class="ln">클라우드 비용의 전체 흐름을 먼저 보여주고, 비용이 달라진 구간은 상세 내역에서 확인할 수 있도록 구성했습니다.</span><span class="ln">요약 지표, 차트, 테이블을 연결하고 조회 조건을 한곳에 모아 반복 조회와 비교를 돕습니다.</span></p>
+
+    <div class="concept reveal">
+      <p class="concept-label">클라우드 비용을 읽는 순서</p>
+      <h3 class="concept-title"><span class="ln">비용 흐름은 한눈에,</span><span class="ln">상세 내역은 단계적으로</span></h3>
+      <p class="concept-desc"><span class="ln">요약 지표에서 비용의 규모를 파악하고,</span><span class="ln">차트와 테이블에서 세부 내역을 확인합니다.</span></p>
+    </div>
+
+    <ul class="points" data-stagger=".1">
+      <li class="point reveal">
+        <strong class="point-title"><span class="ln">Information</span><span class="ln">Hierarchy</span></strong>
+        <p class="point-desc"><span class="ln">요약 지표 → 추이 차트 → 상세 테이블</span></p>
+      </li>
+      <li class="point reveal">
+        <strong class="point-title"><span class="ln">Color</span><span class="ln">Coding</span></strong>
+        <p class="point-desc"><span class="ln">색상과 범례로 서비스별</span><span class="ln">비용을 구분</span></p>
+      </li>
+      <li class="point reveal">
+        <strong class="point-title"><span class="ln">Consistent</span><span class="ln">Controls</span></strong>
+        <p class="point-desc"><span class="ln">조회 조건과 화면 조작 방식을</span><span class="ln">일관되게 적용</span></p>
+      </li>
+    </ul>
+
+    <!-- SCREENS -->
+    <div class="monitors" data-stagger=".1">
+      <figure class="monitor reveal">
+        <img src="assets/monitor-01.png" srcset="assets/monitor-01.png 1x, assets/monitor-01@2x.png 2x" alt="Falcon 알림 패널과 일별 비용 상세 테이블 화면" width="900" height="679">
+      </figure>
+      <figure class="monitor reveal">
+        <img src="assets/monitor-02.png" srcset="assets/monitor-02.png 1x, assets/monitor-02@2x.png 2x" alt="Falcon 월 비용 리포트 대시보드 화면" width="900" height="679">
+      </figure>
+    </div>
+
+  </main>
+</div>
+
+<script src="js/main.js?v=1"></script>
+</body>
+</html>
